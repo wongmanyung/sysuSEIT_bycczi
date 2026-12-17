@@ -12,11 +12,11 @@
 
 本仓库包含一份专为新手编写的 GitHub 使用教程，涵盖从下载代码、上传作品到日常维护的完整流程，为不了解 Github 的同学提供基础指引。本人编写，仅供参考！
 
-### CET6真题（新生CET4备考无需焦虑，高考的老底足矣！）
+### CET6真题（新生备考CET4无需焦虑，高考的老底足矣！）
 
-- ** 2015.06-2017.12下载链接 **：https://wwbwf.lanzoul.com/b01jtmzsbc（密码:bhzi）
-- ** 2018.06-2021.12下载链接 **：https://wwbwf.lanzoul.com/b01jtmzqla（密码:c9af）
-- ** 2022.06-2026.06下载链接 **：https://wwbwf.lanzoul.com/b01jtmzpkd（密码:hda5）
+- **2015.06-2017.12下载链接**：https://wwbwf.lanzoul.com/b01jtmzsbc  （密码:bhzi）
+- **2018.06-2021.12下载链接**：https://wwbwf.lanzoul.com/b01jtmzqla  （密码:c9af）
+- **2022.06-2026.06下载链接**：https://wwbwf.lanzoul.com/b01jtmzpkd  （密码:hda5）
 
 ### 大一上_2026秋
 
@@ -34,7 +34,7 @@
 | 个人笔记 | 本人把课堂内的零散模块整理成若干模块和方法，便于知识点之间的串联和复习 |
 | 习题答案 | 课本课后习题的解答，资料整理自互联网，仅供参考 |
 | 实验报告模板 | 课程实验的报告框架和参考数据 |
-| 期末真题 | 整理自互联网以及来自 [baceoog / SYSU_SEIT_Exam]仓库 |
+| 期末真题 | 整理自互联网以及来自 [baceoog / SYSU_SEIT_Exam] 仓库 |
 
 ---
 
